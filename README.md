@@ -2,10 +2,10 @@
 
 Send meshes from Blender to Substance 3D Painter and bring textures, skins, and meshes right back.
 
-Updates are hosted at https://files.devalt.cloud/blender-to-substance-painter-and-back-gob (current version: `1.2.0`). Download `gob_blender_1.2.0.zip` and `gob_sp_1.2.0.zip` from this repo or from [Releases](https://github.com/CIoudGuy/Blender-to-Substance-Painter-and-back-Gob/releases/latest).
+Updates are hosted at https://files.devalt.cloud/blender-to-substance-painter-and-back-gob (current version: `1.2.1`). Download `gob_blender_1.2.1.zip` and `gob_sp_1.2.1.zip` from this repo or from [Releases](https://github.com/CIoudGuy/Blender-to-Substance-Painter-and-back-Gob/releases/latest).
 
 > **Keep both plugins matched**
-> Install **both** the Blender add-on and Substance Painter plugin on the same version (`1.2.0` on both sides).
+> Install **both** the Blender add-on and Substance Painter plugin on the same version (`1.2.1` on both sides).
 
 ---
 
@@ -27,11 +27,11 @@ Please report any bugs you run into via [Issues](https://github.com/CIoudGuy/Ble
 
 ### Blender
 1. Open `Edit > Preferences > Add-ons > Install from Disk`.
-2. Select `gob_blender_1.2.0.zip` and enable **GoB SP Bridge**.
+2. Select `gob_blender_1.2.1.zip` and enable **GoB SP Bridge**.
 
 ### Substance 3D Painter
 1. Open `Python > Plugins Folder`.
-2. Unzip `gob_sp_1.2.0.zip` so the `gob_sp` folder sits directly inside it.
+2. Unzip `gob_sp_1.2.1.zip` so the `gob_sp` folder sits directly inside it.
 3. Click `Python > Reload Plugins Folder` and enable `gob_sp` under the `Python` menu.
 
 ### Updating
@@ -47,4 +47,4 @@ Install the new zip for **both** Blender and Substance Painter. If updating from
 ![Hide Plugins toolbar in Substance Painter](images/disable-plugins-toolbar.webp)
 
 > **Installing gives `[WinError 2] ... addons\gob_bl.py`**
-> Close Blender completely, reopen it, and re-enable **GoB SP Bridge** under `Edit > Preferences > Add-ons` (reinstall `gob_blender_1.2.0.zip` if needed). Nothing needs to be deleted by hand.
+> Close Blender completely, reopen it, and re-enable **GoB SP Bridge** under `Edit > Preferences > Add-ons` (reinstall `gob_blender_1.2.1.zip` if needed). Nothing needs to be deleted by hand.
